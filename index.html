@@ -53,7 +53,7 @@
     <div id="setup-banner" class="bg-offwhite dark:bg-darkoffwhite border-b border-borderline dark:border-darkborder text-xs text-muted dark:text-darkmuted px-4 py-2.5 flex items-center justify-between gap-4">
         <div class="max-w-5xl mx-auto flex flex-wrap items-center gap-2">
             <span class="font-sans font-semibold text-ink dark:text-darkink uppercase tracking-wider text-[10px] bg-white dark:bg-darkpaper border border-borderline dark:border-darkborder px-2 py-0.5 rounded">Guida Rapida</span>
-            <span>Cliccare i segnalibri laterali <code class="bg-white dark:bg-darkpaper px-1.5 py-0.5 rounded border border-borderline dark:border-darkborder text-ink dark:text-darkink font-mono">about me</code> per visualizzare la sezione corrispondente, gli Short sono visualizzabili in embedded <code class="bg-white dark:bg-darkpaper px-1.5 py-0.5 rounded border border-borderline dark:border-darkborder text-ink dark:text-darkink font-mono">Enjoy it!</code> è disponibile anche la modalità scura.</span>
+            <span>Cliccare i segnalibri <code class="bg-white dark:bg-darkpaper px-1.5 py-0.5 rounded border border-borderline dark:border-darkborder text-ink dark:text-darkink font-mono">about me</code> per visualizzare la sezione corrispondente, gli Short sono visualizzabili in embedded <code class="bg-white dark:bg-darkpaper px-1.5 py-0.5 rounded border border-borderline dark:border-darkborder text-ink dark:text-darkink font-mono">Enjoy it!</code> è disponibile anche la modalità scura.</span>
         </div>
         <button onclick="document.getElementById('setup-banner').remove()" class="text-muted dark:text-darkmuted hover:text-ink dark:hover:text-darkink font-sans font-semibold text-xs px-2 py-1 rounded hover:bg-white dark:hover:bg-darkpaper transition" aria-label="Chiudi avviso">
             ✕
@@ -775,9 +775,17 @@
                                 href="https://www.subito.it/utente/118313556" 
                                 target="_blank" 
                                 rel="noopener noreferrer" 
-                                class="inline-flex items-center gap-2 font-sans text-sm font-bold text-ink dark:text-darkink underline underline-offset-4 hover:opacity-70 transition"
+                                class="inline-flex items-center gap-3 font-sans text-sm font-bold text-ink dark:text-darkink underline underline-offset-4 hover:opacity-70 transition"
                             >
-                                ▶ Visita lo Store su Subito.it ↗
+                                <svg viewBox="0 0 100 100" class="w-9 h-9 shrink-0" aria-hidden="true">
+                                    <!-- Cerchio esterno -->
+                                    <circle cx="50" cy="50" r="44.5" fill="none" stroke="currentColor" stroke-width="5.5" />
+                                    <!-- Tre lineette interne piene -->
+                                    <rect x="19" y="64" width="32" height="11" rx="3.5" fill="currentColor" transform="rotate(21 35 69.5)" />
+                                    <rect x="28" y="40.5" width="38" height="11" rx="3.5" fill="currentColor" transform="rotate(45 47 46)" />
+                                    <rect x="54" y="29" width="32" height="11" rx="3.5" fill="currentColor" transform="rotate(68 70 34.5)" />
+                                </svg>
+                                <span>▶ Visita lo Store su Subito.it ↗</span>
                             </a>
                         </div>
                 </div>
