@@ -844,6 +844,8 @@
          ========================================================================= -->
     <script>
         document.addEventListener('DOMContentLoaded', async () => {
+            let currentLang = 'it';
+
             // --- 0. PLAYER YOUTUBE (Event Delegation per card statiche e dinamiche) ---
             function loadYouTubePlayer(card) {
                 if (!card || card.dataset.youtubeLoaded === 'true') return;
@@ -988,7 +990,7 @@
                     grid.innerHTML = shortsOnly.map((short, index) => {
                         const safeTitle = short.title.replace(/"/g, '&quot;');
                         const badgeNuovo = index === 0
-                            ? `<span class="absolute top-2 left-2 font-sans text-[9px] font-bold uppercase tracking-wider bg-white text-ink px-1.5 py-0.5 rounded">Nuovo</span>`
+                            ? `<span class="short-new-badge absolute top-2 left-2 font-sans text-[9px] font-bold uppercase tracking-wider bg-white text-ink px-1.5 py-0.5 rounded">${currentLang === 'en' ? 'New' : 'Nuovo'}</span>`
                             : "";
 
                         return `
@@ -1021,8 +1023,8 @@
                                 <p class="font-sans font-semibold text-xs text-ink dark:text-darkink leading-snug line-clamp-2 mb-1">
                                     ${short.title}
                                 </p>
-                                <a href="${short.url}" target="_blank" rel="noopener noreferrer" class="font-sans text-[11px] text-muted dark:text-darkmuted hover:text-ink dark:hover:text-darkink underline underline-offset-2">
-                                    Apri su YouTube ↗
+                                <a href="${short.url}" target="_blank" rel="noopener noreferrer" class="short-yt-link font-sans text-[11px] text-muted dark:text-darkmuted hover:text-ink dark:hover:text-darkink underline underline-offset-2">
+                                    ${currentLang === 'en' ? 'Open on YouTube ↗' : 'Apri su YouTube ↗'}
                                 </a>
                             </div>
                         `;
@@ -1046,7 +1048,6 @@
             // --- 4. GESTIONE LINGUA IT / EN ---
             const langToggleBtn = document.getElementById('lang-toggle');
             const langLabel = document.getElementById('lang-label');
-            let currentLang = 'it';
 
             // Salva l'HTML originale italiano di tutte le sezioni traducibili senza alterarlo minimamente
             const i18nSections = [
@@ -1167,6 +1168,14 @@
                 document.title = lang === 'it' ? titleIT : titleEN;
                 i18nSections.forEach(item => {
                     item.el.innerHTML = lang === 'it' ? item.it : item.en;
+                });
+
+                // Aggiorna i testi dinamici delle card YouTube Shorts in "Latest Content"
+                document.querySelectorAll('.short-yt-link').forEach(el => {
+                    el.textContent = lang === 'it' ? 'Apri su YouTube ↗' : 'Open on YouTube ↗';
+                });
+                document.querySelectorAll('.short-new-badge').forEach(el => {
+                    el.textContent = lang === 'it' ? 'Nuovo' : 'New';
                 });
             }
 
