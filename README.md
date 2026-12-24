@@ -17,6 +17,7 @@ Sito web statico monopagina (SPA) dedicato al portfolio e alla biografia persona
 * **Design System Editoriale**: Palette personalizzata inspirata alla carta stampata (`paper`, `offwhite`, `ink`, `muted`) con varianti dedicate per il tema scuro (`darkpaper`, `darkoffwhite`, `darkink`).
 * **Prevenzione FOUC (Flash of Unstyled Content)**: Uno script inline nell'intestazione legge `localStorage` prima del rendering del `<body>`, applicando immediatamente la classe `.dark` ed evitando sfarfallii visivi al caricamento.
 * **Banner Informativo Richiudibile**: Avviso superiore discreto con istruzioni rapide di navigazione, rimovibile dal DOM con un clic.
+* **Versione Inglese**: Pulsante, vicino alla modalità scura, per visualizzare la versione inglese del portfolio. All'aggiornamento ritorna automaticamente alla lingua di default italiana.
 
 ## 🚀 Utilizzo e Personalizzazione
 
