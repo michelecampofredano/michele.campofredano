@@ -1,3 +1,7 @@
+<a href="README.en.md">
+  <img src="https://img.shields.io/badge/LANG-EN-orange" alt="Read in English">
+</a>
+
 # Michele Campofredano — Portfolio Personale
 
 Sito web statico monopagina (SPA) dedicato al portfolio e alla biografia personale, progettato con un layout editoriale minimale ispirato allo stile di *Matej Latin* e supporto nativo per la modalità scura.
