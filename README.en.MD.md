@@ -1,5 +1,5 @@
-<a href="README.md">
-  <img src="https://img.shields.io/badge/LANG-IT-87CEEB?style=for-the-badge" alt="Leggi in Italiano">
+<a href="https://github.com/michelecampofredano/michele.campofredano">
+  <img src="https://img.shields.io/badge/LANG-IT-87CEEB" alt="Leggi in Italiano">
 </a>
 
 # Michele Campofredano — Personal Portfolio
